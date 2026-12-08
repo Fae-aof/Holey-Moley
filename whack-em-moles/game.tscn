@@ -1,0 +1,76 @@
+[gd_scene format=3 uid="uid://0lguvul2pihq"]
+
+[ext_resource type="Script" uid="uid://ckv22mig1wjar" path="res://game.gd" id="1_80nbo"]
+[ext_resource type="PackedScene" uid="uid://efwq2crrue8l" path="res://Mole.tscn" id="2_e2o6t"]
+
+[node name="Game" type="CanvasLayer" unique_id=942470400]
+script = ExtResource("1_80nbo")
+
+[node name="Score Label" type="Label" parent="." unique_id=850422111]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -11.5
+offset_right = 20.0
+offset_bottom = 11.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 32
+text = "Score: 0"
+horizontal_alignment = 1
+
+[node name="Time Label" type="Label" parent="." unique_id=749427373]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 99.0
+offset_top = -22.5
+offset_right = 220.0
+offset_bottom = 22.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 32
+text = "Time: 0"
+horizontal_alignment = 1
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1339608340]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 50
+theme_override_constants/margin_top = 50
+theme_override_constants/margin_right = 50
+theme_override_constants/margin_bottom = 50
+
+[node name="Mole Spots" type="GridContainer" parent="MarginContainer" unique_id=155703669]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_override_constants/h_separation = 150
+theme_override_constants/v_separation = 100
+columns = 3
+
+[node name="Button" parent="MarginContainer/Mole Spots" unique_id=25796711 instance=ExtResource("2_e2o6t")]
+layout_mode = 2
+
+[node name="Button2" parent="MarginContainer/Mole Spots" unique_id=815416360 instance=ExtResource("2_e2o6t")]
+layout_mode = 2
+
+[node name="Button3" parent="MarginContainer/Mole Spots" unique_id=577470393 instance=ExtResource("2_e2o6t")]
+layout_mode = 2
+
+[node name="Button4" parent="MarginContainer/Mole Spots" unique_id=2123502111 instance=ExtResource("2_e2o6t")]
+layout_mode = 2
+
+[node name="Button5" parent="MarginContainer/Mole Spots" unique_id=1075935634 instance=ExtResource("2_e2o6t")]
+layout_mode = 2
+
+[node name="Button6" parent="MarginContainer/Mole Spots" unique_id=413971953 instance=ExtResource("2_e2o6t")]
+layout_mode = 2
