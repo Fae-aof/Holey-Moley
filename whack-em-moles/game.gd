@@ -1,6 +1,6 @@
 extends CanvasLayer
 
-@onready var mole_spots_parent: GridContainer = $"MarginContainer/Mole Spots"
+@onready var mole_spots_parent: MarginContainer = $"Mole Spots Parent"
 @onready var score_label: Label = $"Score Label"
 @onready var time_label: Label = $"Time Label"
 
@@ -21,9 +21,9 @@ func _ready() -> void:
 		i.connect("score_up", score_up)
 
 func _process(delta: float) -> void:
-	timer += delta
 	time -= delta
 	time_label.text = "Time: " + str(roundi(time))
+	timer += delta
 	if timer >= cooldown:
 		var spot_num = randi_range(0, mole_spots.size()-1)
 		mole_spots[spot_num].pop()
@@ -35,5 +35,6 @@ func set_cooldown():
 
 
 func score_up(value : int):
+	print('socr')
 	score += value
 	score_label.text = "Score: " + str(score)

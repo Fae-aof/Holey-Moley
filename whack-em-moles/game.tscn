@@ -1,44 +1,45 @@
 [gd_scene format=3 uid="uid://0lguvul2pihq"]
 
 [ext_resource type="Script" uid="uid://ckv22mig1wjar" path="res://game.gd" id="1_80nbo"]
-[ext_resource type="PackedScene" uid="uid://efwq2crrue8l" path="res://Mole.tscn" id="2_e2o6t"]
+[ext_resource type="PackedScene" uid="uid://efwq2crrue8l" path="res://Moles/Mole.tscn" id="2_e2o6t"]
+[ext_resource type="Texture2D" uid="uid://ck0gp7cugckgu" path="res://HM sprites/Background.png" id="2_fc0e3"]
+[ext_resource type="Texture2D" uid="uid://bg6iflbnn4s25" path="res://HM sprites/Arcade Machine.png" id="4_7jktm"]
+[ext_resource type="Texture2D" uid="uid://7kdh2oxcfhau" path="res://HM sprites/Holes.png" id="4_ryrav"]
 
 [node name="Game" type="CanvasLayer" unique_id=942470400]
 script = ExtResource("1_80nbo")
 
+[node name="Background" type="Sprite2D" parent="." unique_id=15569969]
+texture = ExtResource("2_fc0e3")
+centered = false
+
 [node name="Score Label" type="Label" parent="." unique_id=850422111]
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -20.0
-offset_top = -11.5
-offset_right = 20.0
-offset_bottom = 11.5
-grow_horizontal = 2
-grow_vertical = 2
+offset_right = 121.0
+offset_bottom = 45.0
 theme_override_font_sizes/font_size = 32
 text = "Score: 0"
 horizontal_alignment = 1
 
 [node name="Time Label" type="Label" parent="." unique_id=749427373]
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = 99.0
-offset_top = -22.5
-offset_right = 220.0
-offset_bottom = 22.5
-grow_horizontal = 2
-grow_vertical = 2
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -121.0
+offset_bottom = 45.0
+grow_horizontal = 0
 theme_override_font_sizes/font_size = 32
 text = "Time: 0"
 horizontal_alignment = 1
 
-[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1339608340]
+[node name="Sprite2D2" type="Sprite2D" parent="." unique_id=1411405636]
+texture = ExtResource("4_ryrav")
+centered = false
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=983698038]
+texture = ExtResource("4_7jktm")
+centered = false
+
+[node name="Mole Spots Parent" type="MarginContainer" parent="." unique_id=1339608340]
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
@@ -49,28 +50,17 @@ theme_override_constants/margin_top = 50
 theme_override_constants/margin_right = 50
 theme_override_constants/margin_bottom = 50
 
-[node name="Mole Spots" type="GridContainer" parent="MarginContainer" unique_id=155703669]
-layout_mode = 2
-size_flags_horizontal = 4
-size_flags_vertical = 4
-theme_override_constants/h_separation = 150
-theme_override_constants/v_separation = 100
-columns = 3
+[node name="Mole1" parent="Mole Spots Parent" unique_id=766284625 instance=ExtResource("2_e2o6t")]
+position = Vector2(392.00003, 206)
 
-[node name="Button" parent="MarginContainer/Mole Spots" unique_id=25796711 instance=ExtResource("2_e2o6t")]
-layout_mode = 2
+[node name="Mole2" parent="Mole Spots Parent" unique_id=1939316019 instance=ExtResource("2_e2o6t")]
+position = Vector2(599, 206)
 
-[node name="Button2" parent="MarginContainer/Mole Spots" unique_id=815416360 instance=ExtResource("2_e2o6t")]
-layout_mode = 2
+[node name="Mole3" parent="Mole Spots Parent" unique_id=856249173 instance=ExtResource("2_e2o6t")]
+position = Vector2(799, 206)
 
-[node name="Button3" parent="MarginContainer/Mole Spots" unique_id=577470393 instance=ExtResource("2_e2o6t")]
-layout_mode = 2
+[node name="Mole4" parent="Mole Spots Parent" unique_id=98812740 instance=ExtResource("2_e2o6t")]
+position = Vector2(490, 348)
 
-[node name="Button4" parent="MarginContainer/Mole Spots" unique_id=2123502111 instance=ExtResource("2_e2o6t")]
-layout_mode = 2
-
-[node name="Button5" parent="MarginContainer/Mole Spots" unique_id=1075935634 instance=ExtResource("2_e2o6t")]
-layout_mode = 2
-
-[node name="Button6" parent="MarginContainer/Mole Spots" unique_id=413971953 instance=ExtResource("2_e2o6t")]
-layout_mode = 2
+[node name="Mole5" parent="Mole Spots Parent" unique_id=280894410 instance=ExtResource("2_e2o6t")]
+position = Vector2(699, 349)

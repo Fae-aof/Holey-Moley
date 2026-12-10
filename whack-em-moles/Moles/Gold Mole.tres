@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="Mole_Type" format=3 uid="uid://biqvbmteup163"]
+
+[ext_resource type="Script" uid="uid://cgup58ke6yi5s" path="res://Moles/Mole Type.gd" id="1_f2gnx"]
+[ext_resource type="Texture2D" uid="uid://djyr5i0hcm0ow" path="res://HM sprites/Gold Mole Cropped.png" id="2_1rv7g"]
+
+[resource]
+script = ExtResource("1_f2gnx")
+chance = 0.1
+value = 3
+wait_time_min = 0.9
+wait_time_max = 1.45
+sprite = ExtResource("2_1rv7g")
+metadata/_custom_type_script = "uid://cgup58ke6yi5s"
