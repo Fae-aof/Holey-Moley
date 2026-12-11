@@ -1,7 +1,8 @@
 [gd_scene format=3 uid="uid://efwq2crrue8l"]
 
-[ext_resource type="Texture2D" uid="uid://jj65yvuulbs8" path="res://HM sprites/Brown Mole Cropped.png" id="1_e21h1"]
+[ext_resource type="Texture2D" uid="uid://b8d2jvs33n7pb" path="res://HM sprites/Brown Mole.png" id="1_61vf2"]
 [ext_resource type="Script" uid="uid://kyvoawasvgar" path="res://Moles/mole.gd" id="1_tibof"]
+[ext_resource type="Texture2D" uid="uid://gsddfg3bxv41" path="res://HM sprites/Rectangle Mask.png" id="1_v7h1a"]
 [ext_resource type="Script" uid="uid://cgup58ke6yi5s" path="res://Moles/Mole Type.gd" id="3_61vf2"]
 [ext_resource type="Resource" uid="uid://biqvbmteup163" path="res://Moles/Gold Mole.tres" id="4_v7h1a"]
 
@@ -16,8 +17,9 @@ bg_color = Color(0.8133189, 0.5244474, 0.26553512, 1)
 
 [node name="Mole" type="Sprite2D" unique_id=766284625]
 clip_children = 1
+position = Vector2(0, -4)
 scale = Vector2(0.3, 0.3)
-texture = ExtResource("1_e21h1")
+texture = ExtResource("1_v7h1a")
 centered = false
 script = ExtResource("1_tibof")
 mole_types = Array[ExtResource("3_61vf2")]([ExtResource("4_v7h1a")])
@@ -31,14 +33,14 @@ theme_override_styles/hover = SubResource("StyleBoxFlat_tibof")
 theme_override_styles/disabled = SubResource("StyleBoxFlat_feb5d")
 text = "
 "
-icon = ExtResource("1_e21h1")
+icon = ExtResource("1_61vf2")
 flat = true
 alignment = 0
 
 [node name="Blank" type="Button" parent="." unique_id=173753460]
 offset_left = -3.0
-offset_top = 553.3333
+offset_top = 580.0
 offset_right = 306.66666
-offset_bottom = 816.6666
+offset_bottom = 843.3333
 
 [connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

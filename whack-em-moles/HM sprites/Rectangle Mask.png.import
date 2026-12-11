@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://jj65yvuulbs8"
-path="res://.godot/imported/Brown Mole Cropped.png-098137e1538ad038f680e989b0c71227.ctex"
+uid="uid://gsddfg3bxv41"
+path="res://.godot/imported/Rectangle Mask.png-b498441c312be714760dcbf64f078ee6.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://HM sprites/Brown Mole Cropped.png"
-dest_files=["res://.godot/imported/Brown Mole Cropped.png-098137e1538ad038f680e989b0c71227.ctex"]
+source_file="res://HM sprites/Rectangle Mask.png"
+dest_files=["res://.godot/imported/Rectangle Mask.png-b498441c312be714760dcbf64f078ee6.ctex"]
 
 [params]
 

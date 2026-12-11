@@ -11,9 +11,13 @@ config_version=5
 [application]
 
 config/name="Whack Em Moles"
-run/main_scene="uid://0lguvul2pihq"
+run/main_scene="uid://clelsk07wa5t4"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="res://icon.svg"
+
+[autoload]
+
+GameManager="*uid://h1otljt0h31a"
 
 [display]
 

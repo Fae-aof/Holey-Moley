@@ -1,0 +1,49 @@
+[gd_scene format=3 uid="uid://clelsk07wa5t4"]
+
+[ext_resource type="Script" uid="uid://bkraelsbw4ncy" path="res://main_menu.gd" id="1_5b7ti"]
+
+[node name="Main Menu" type="CanvasLayer" unique_id=1758802833]
+script = ExtResource("1_5b7ti")
+
+[node name="Panel" type="Panel" parent="." unique_id=2095533384]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Start Game" type="Button" parent="." unique_id=1149204635]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -220.0
+offset_top = -48.0
+offset_right = 220.0
+offset_bottom = 41.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_override_font_sizes/font_size = 42
+text = "Start Game!"
+
+[node name="High Score" type="Label" parent="." unique_id=1316482577]
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -183.0
+offset_top = -281.0
+offset_right = 183.0
+offset_bottom = -178.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_font_sizes/font_size = 42
+text = "HIgh Score: "
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[connection signal="pressed" from="Start Game" to="." method="_on_start_game_pressed"]
