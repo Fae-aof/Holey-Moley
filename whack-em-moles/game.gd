@@ -1,6 +1,6 @@
 extends CanvasLayer
 
-@onready var mole_spots_parent: MarginContainer = $"Mole Spots Parent"
+@onready var mole_spots_parent: Node2D = $"Mole Spots Parent"
 @onready var score_label: Label = $"Score Label"
 @onready var time_label: Label = $"Time Label"
 
@@ -15,7 +15,7 @@ var cooldown_max = 1.35
 var cooldown_min = 0.65
 var timer = 0
 
-var time = 10
+var time = 20
 
 func _ready() -> void:
 	GameManager.score = 0

@@ -5,6 +5,7 @@
 [ext_resource type="Texture2D" uid="uid://ck0gp7cugckgu" path="res://HM sprites/Background.png" id="2_fc0e3"]
 [ext_resource type="Texture2D" uid="uid://bg6iflbnn4s25" path="res://HM sprites/Arcade Machine.png" id="4_7jktm"]
 [ext_resource type="Texture2D" uid="uid://7kdh2oxcfhau" path="res://HM sprites/Holes.png" id="4_ryrav"]
+[ext_resource type="Script" uid="uid://bskwba4ep6dgu" path="res://side_moles.gd" id="6_ryrav"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1vivr"]
 bg_color = Color(0.09009851, 0.09009846, 0.09009848, 0.9137255)
@@ -45,16 +46,7 @@ centered = false
 texture = ExtResource("4_7jktm")
 centered = false
 
-[node name="Mole Spots Parent" type="MarginContainer" parent="." unique_id=1339608340]
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-theme_override_constants/margin_left = 50
-theme_override_constants/margin_top = 50
-theme_override_constants/margin_right = 50
-theme_override_constants/margin_bottom = 50
+[node name="Mole Spots Parent" type="Node2D" parent="." unique_id=700301270]
 
 [node name="Mole1" parent="Mole Spots Parent" unique_id=766284625 instance=ExtResource("2_e2o6t")]
 position = Vector2(392.00003, 172)
@@ -70,6 +62,29 @@ position = Vector2(489.99997, 315)
 
 [node name="Mole5" parent="Mole Spots Parent" unique_id=280894410 instance=ExtResource("2_e2o6t")]
 position = Vector2(699, 316)
+
+[node name="Side Moles" type="Node2D" parent="." unique_id=1092513535]
+script = ExtResource("6_ryrav")
+
+[node name="Left Mole" parent="Side Moles" unique_id=1535951471 instance=ExtResource("2_e2o6t")]
+position = Vector2(170, 469)
+rotation = 1.5707964
+
+[node name="Min" type="Marker2D" parent="Side Moles/Left Mole" unique_id=963387719]
+position = Vector2(509.99997, 39.99996)
+
+[node name="Max" type="Marker2D" parent="Side Moles/Left Mole" unique_id=843302399]
+position = Vector2(-1200, 40.00004)
+
+[node name="Left Mole2" parent="Side Moles" unique_id=1963072499 instance=ExtResource("2_e2o6t")]
+position = Vector2(1112, 346)
+rotation = -1.5707964
+
+[node name="Min" type="Marker2D" parent="Side Moles/Left Mole2" unique_id=113123319]
+position = Vector2(509.99997, 39.99996)
+
+[node name="Max" type="Marker2D" parent="Side Moles/Left Mole2" unique_id=1842001888]
+position = Vector2(-1200, 40.00004)
 
 [node name="Game Over Panel" type="Panel" parent="." unique_id=548546743]
 process_mode = 3

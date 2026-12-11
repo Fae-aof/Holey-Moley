@@ -1,5 +1,7 @@
 extends Sprite2D
 
+@onready var point_display = preload("res://Point Display.tscn")
+
 @onready var button: Button = $Button
 
 @export var mole_types : Array[Mole_Type]
@@ -51,3 +53,8 @@ func _on_button_pressed() -> void:
 	bonked = true
 	button.disabled = true
 	score_up.emit(value)
+	var point = point_display.instantiate()
+	point.value = value
+	get_parent().add_child(point)
+	var spot = global_position + Vector2(-8, 55)
+	point.start(spot)
