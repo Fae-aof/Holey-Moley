@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://dk0nvvy4epd5n"
+path="res://.godot/imported/Thwack.wav-2e8c4698dc5358de539a484f1e31fb60.sample"
+
+[deps]
+
+source_file="res://Holey! Moley! SFX/Thwack.wav"
+dest_files=["res://.godot/imported/Thwack.wav-2e8c4698dc5358de539a484f1e31fb60.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

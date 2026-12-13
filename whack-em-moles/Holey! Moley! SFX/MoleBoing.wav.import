@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://v4n0aa8fq7af"
+path="res://.godot/imported/MoleBoing.wav-b4aec4cad57a80cc26d701b5450add91.sample"
+
+[deps]
+
+source_file="res://Holey! Moley! SFX/MoleBoing.wav"
+dest_files=["res://.godot/imported/MoleBoing.wav-b4aec4cad57a80cc26d701b5450add91.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

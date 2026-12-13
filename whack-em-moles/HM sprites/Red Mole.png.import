@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://ck0gp7cugckgu"
-path="res://.godot/imported/Background.png-eb48ae04677f620a330321a2ebb92b13.ctex"
+uid="uid://cyvrnl13irh1g"
+path="res://.godot/imported/Red Mole.png-43b359cc842956e3ba4d5157f85cb218.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://HM sprites/Background.png"
-dest_files=["res://.godot/imported/Background.png-eb48ae04677f620a330321a2ebb92b13.ctex"]
+source_file="res://HM sprites/Red Mole.png"
+dest_files=["res://.godot/imported/Red Mole.png-43b359cc842956e3ba4d5157f85cb218.ctex"]
 
 [params]
 

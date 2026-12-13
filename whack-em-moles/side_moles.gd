@@ -5,9 +5,11 @@ var maxs = []
 var mins = []
 
 var timer = 0
-var cooldown_max = 2
-var cooldown_min = 1
+var cooldown_max = 7
+var cooldown_min = 5
 var cooldown = cooldown_max
+
+var milestone_timer = 0
 
 func _ready() -> void:
 	moles = get_children()
@@ -21,13 +23,17 @@ func _ready() -> void:
 
 func _process(delta: float) -> void:
 	timer += delta
+	milestone_timer += delta
+	if milestone_timer >= 15:
+		cooldown_max -= 1.8
+		cooldown_min -= 1.5
+		milestone_timer = 0
 	if timer >= cooldown:
 		pop_mole()
 		timer = 0
 		cooldown = randf_range(cooldown_min, cooldown_max)
 
 func pop_mole():
-	print("pop")
 	var side = randi_range(0, moles.size() - 1)
 	var rand_x = randf_range(mins[side].x, maxs[side].x)
 	var rand_y = randf_range(mins[side].y, maxs[side].y)

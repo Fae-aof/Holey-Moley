@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="Mole_Type" format=3 uid="uid://d26u0g5ep637d"]
+
+[ext_resource type="Script" uid="uid://cgup58ke6yi5s" path="res://Moles/Mole Type.gd" id="1_f3mil"]
+[ext_resource type="Texture2D" uid="uid://c712w76abqjm3" path="res://HM sprites/Grey Mole.png" id="2_v4jmp"]
+
+[resource]
+script = ExtResource("1_f3mil")
+chance = 0.04
+wait_time_min = 1.0
+wait_time_max = 1.4
+sprite = ExtResource("2_v4jmp")
+metadata/_custom_type_script = "uid://cgup58ke6yi5s"

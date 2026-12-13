@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bg6iflbnn4s25"
-path="res://.godot/imported/Arcade Machine.png-1c40091bb339ad94daaac900fd6e56d5.ctex"
+uid="uid://cb1ce71og8i8n"
+path="res://.godot/imported/H!M! Arcade Machine.png-3fbfa48fc6c0ace7906550f760220435.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://HM sprites/Arcade Machine.png"
-dest_files=["res://.godot/imported/Arcade Machine.png-1c40091bb339ad94daaac900fd6e56d5.ctex"]
+source_file="res://HM sprites/H!M! Arcade Machine.png"
+dest_files=["res://.godot/imported/H!M! Arcade Machine.png-3fbfa48fc6c0ace7906550f760220435.ctex"]
 
 [params]
 

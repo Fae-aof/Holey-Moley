@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://diimaawicg17n"
+path="res://.godot/imported/GameOver.wav-c79b38d5c13eeed0c7838a92b5cf0055.sample"
+
+[deps]
+
+source_file="res://Holey! Moley! SFX/GameOver.wav"
+dest_files=["res://.godot/imported/GameOver.wav-c79b38d5c13eeed0c7838a92b5cf0055.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

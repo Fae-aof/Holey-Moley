@@ -3,14 +3,15 @@
 [ext_resource type="Script" uid="uid://car5qmkbbiaca" path="res://point_display.gd" id="1_r1ni2"]
 
 [node name="Point" type="Label" unique_id=1892694730]
-custom_minimum_size = Vector2(101, 0)
-offset_right = 101.0
-offset_bottom = 69.0
+modulate = Color(1, 1, 1, 0.6509804)
+custom_minimum_size = Vector2(132, 0)
+offset_right = 132.0
+offset_bottom = 39.0
 size_flags_horizontal = 4
 theme_override_colors/font_color = Color(1, 1, 1, 1)
 theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 theme_override_constants/outline_size = 20
-theme_override_font_sizes/font_size = 42
+theme_override_font_sizes/font_size = 28
 text = "+ 1"
 horizontal_alignment = 1
 script = ExtResource("1_r1ni2")
